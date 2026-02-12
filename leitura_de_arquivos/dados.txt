@@ -1,0 +1,14 @@
+[
+  {
+    "nome": "Lucas",
+    "anoNascimento": 2007
+  },
+  {
+    "nome": "Ana",
+    "anoNascimento": 1990
+  },
+  {
+    "nome": "João",
+    "anoNascimento": 1983
+  }
+]
